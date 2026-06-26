@@ -1,0 +1,10 @@
+Feature,Importance
+pressure,0.282021
+energy_consumption,0.253905
+flow_rate,0.231939
+pump_speed,0.107124
+temperature,0.043752
+segment_id,0.034607
+compressor_state,0.021770
+pump_state,0.017714
+valve_status,0.007168
