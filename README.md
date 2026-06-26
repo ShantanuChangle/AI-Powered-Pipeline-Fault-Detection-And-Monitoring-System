@@ -2371,65 +2371,6 @@ Providing engineering recommendations
 
 This PoC validates the feasibility of applying AI and Generative AI to industrial monitoring and predictive maintenance use cases.
 
-GDrive Deliverables Structure
-AI-Based-Pipeline-Fault-Detection-System
-│
-├── Source Code
-│   ├── app.py
-│   ├── src/
-│   ├── models/
-│   └── requirements.txt
-│
-├── Dataset Information
-│   ├── Dataset Link
-│   └── Dataset Description
-│
-├── Documentation
-│   └── Final PoC Document
-│
-├── Model Files
-│   ├── random_forest_without_alarm.pkl
-│   └── isolation_forest.pkl
-│
-├── Screenshots
-│   ├── Dashboard Home
-│   ├── Normal Scenario
-│   ├── Fault Scenario
-│   ├── Anomaly Scenario
-│   └── AI Recommendation Output
-│
-└── Demo Assets
-    └── Presentation / Demo Notes
-    
-Screenshots Section
-Screenshot 1 – Dashboard Home Screen
-
-[Insert Screenshot]
-
-Screenshot 2 – Normal Operating Condition
-
-[Insert Screenshot]
-
-Screenshot 3 – Fault Prediction Scenario
-
-[Insert Screenshot]
-
-Screenshot 4 – Anomaly Detection Scenario
-
-[Insert Screenshot]
-
-Screenshot 5 – High Risk Condition
-
-[Insert Screenshot]
-
-Screenshot 6 – AI Generated Maintenance Recommendation
-
-[Insert Screenshot]
-
-Final Project Summary
-
-Project Title: AI-Based Pipeline Fault Detection and Monitoring System
-
 Technology Stack:
 
 Python
